@@ -1,6 +1,6 @@
 [package]
 name = "mackerel_plugin_loadavg"
-version = "0.2.1"
+version = "0.2.2"
 edition = "2024"
 description = "Loadavg plugin for Mackerel"
 repository = "https://github.com/itchyny/mackerel-plugin-loadavg"
