@@ -1,13 +1,13 @@
 [package]
 name = "mackerel_plugin_loadavg"
 version = "0.2.1"
-authors = ["itchyny <itchyny@cybozu.co.jp>"]
+edition = "2024"
 description = "Loadavg plugin for Mackerel"
 repository = "https://github.com/itchyny/mackerel-plugin-loadavg"
+authors = ["itchyny <itchyny@cybozu.co.jp>"]
 readme = "README.md"
 license = "MIT"
 keywords = ["cli", "mackerel"]
-edition = "2021"
 
 [profile.release]
 lto = true
@@ -15,8 +15,8 @@ strip = true
 codegen-units = 1
 
 [dependencies]
-mackerel_plugin = "0.2.6"
-libc = "0.2.150"
+mackerel_plugin = "0.3.0"
+libc = "0.2.191"
 
 [[bin]]
 name = "mackerel-plugin-loadavg"
