@@ -1,4 +1,4 @@
-use mackerel_plugin::{graph, Graph, Plugin};
+use mackerel_plugin::{Graph, Plugin, graph};
 use std::collections::HashMap;
 
 pub struct LoadavgPlugin {}
